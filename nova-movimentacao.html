@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinControl | Nova movimentação</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="movimentacao-body">
+    <header class="movimentacao-cabecalho">
+        <a class="movimentacao-logo" href="dashboard.html">
+            FinControl
+        </a>
+
+        <a class="voltar-dashboard" href="dashboard.html">
+            Voltar ao dashboard
+        </a>
+    </header>
+
+    <main class="movimentacao-conteudo">
+        <section class="movimentacao-cartao">
+            <div class="movimentacao-apresentacao">
+                <h1>Nova movimentação</h1>
+
+                <p>
+                    Preencha os dados para registrar uma receita ou despesa.
+                </p>
+            </div>
+
+            <form class="movimentacao-formulario">
+                <div class="campo-formulario">
+                    <label for="descricao">Descrição</label>
+
+                    <input
+                        type="text"
+                        id="descricao"
+                        name="descricao"
+                        placeholder="Ex.: Mercado, salário ou aluguel"
+                        required
+                    >
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="valor">Valor</label>
+
+                    <input
+                        type="number"
+                        id="valor"
+                        name="valor"
+                        placeholder="0,00"
+                        step="0.01"
+                        min="0.01"
+                        required
+                    >
+                </div>
+
+                <fieldset class="campo-tipo">
+                    <legend>Tipo da movimentação</legend>
+
+                    <div class="opcoes-tipo">
+                        <label class="opcao-tipo receita-opcao">
+                            <input
+                                type="radio"
+                                name="tipo"
+                                value="receita"
+                                required
+                            >
+
+                            <span>Receita</span>
+                        </label>
+
+                        <label class="opcao-tipo despesa-opcao">
+                            <input
+                                type="radio"
+                                name="tipo"
+                                value="despesa"
+                                required
+                            >
+
+                            <span>Despesa</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="campo-formulario">
+                    <label for="categoria">Categoria</label>
+
+                    <select
+                        id="categoria"
+                        name="categoria"
+                        required
+                    >
+                        <option value="" disabled selected>
+                            Selecione uma categoria
+                        </option>
+
+                        <option value="alimentacao">
+                            Alimentação
+                        </option>
+
+                        <option value="transporte">
+                            Transporte
+                        </option>
+
+                        <option value="moradia">
+                            Moradia
+                        </option>
+
+                        <option value="trabalho">
+                            Trabalho
+                        </option>
+
+                        <option value="lazer">
+                            Lazer
+                        </option>
+
+                        <option value="outros">
+                            Outros
+                        </option>
+                    </select>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="data">Data</label>
+
+                    <input
+                        type="date"
+                        id="data"
+                        name="data"
+                        required
+                    >
+                </div>
+
+                <div class="movimentacao-acoes">
+                    <a
+                        class="botao-cancelar"
+                        href="dashboard.html"
+                    >
+                        Cancelar
+                    </a>
+
+                    <button
+                        class="botao-principal"
+                        type="submit"
+                    >
+                        Salvar movimentação
+                    </button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="nova-movimentacao.js"></script>
+</body>
+</html>

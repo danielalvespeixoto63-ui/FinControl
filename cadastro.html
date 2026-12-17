@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fincontrol | Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-autenticacao">
+    <main class="cadastro-pagina">
+        <h1 class="cadastro-logo">FinControl</h1>
+        <h2 class="cadastro-titulo">Crie sua conta</h2>
+
+        <p class="cadastro-descricao">
+            Organize suas finanças de forma simples e segura.
+        </p>
+
+        <form class="cadastro-formulario">
+            <div class="campo-formulario">
+                <label for="nome">Nome completo</label>
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome completo"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div class="campo-formulario">
+                <label for="email">E-mail</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="campo-formulario">
+                <label for="senha">Senha</label>
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    placeholder="Crie uma senha"
+                    minlength="6"
+                    maxlength="100"
+                    autocomplete="new-password"
+                    required
+                >
+            </div>
+
+            <div class="campo-formulario">
+                <label for="confirmar-senha">Confirmar senha</label>
+                <input
+                    type="password"
+                    id="confirmar-senha"
+                    name="confirmar-senha"
+                    placeholder="Digite a senha novamente"
+                    minlength="6"
+                    maxlength="100"
+                    autocomplete="new-password"
+                    required
+                >
+            </div>
+
+            <button class="botao-principal" type="submit">
+                Criar conta
+            </button>
+        </form>
+
+        <p class="cadastro-link">
+            Já tem uma conta?
+            <a href="login.html">Faça login</a>
+        </p>
+    </main>
+</body>
+</html>
